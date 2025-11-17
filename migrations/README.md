@@ -1,0 +1,1 @@
+Run migrations using psql or your PG client: `psql $DATABASE_URL -f migrations/schema.sql`
